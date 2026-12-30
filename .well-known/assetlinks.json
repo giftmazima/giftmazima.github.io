@@ -1,0 +1,1 @@
+[{      "relation": ["delegate_permission/common.handle_all_urls"],      "target": {        "namespace": "android_app",        "package_name": "com.mpasaone.app",        "sha256_cert_fingerprints": ["E9:1E:A1:6F:1E:11:02:FA:5B:FA:84:3B:24:27:BA:8B:AF:84:1A:7A:B7:1A:1E:83:25:E9:3C:2D:28:56:84:DB"]      }    }]
